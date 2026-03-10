@@ -1,0 +1,37 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+h1{
+    margin-top:20px;
+}
+
+.board{
+    width:300px;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    grid-template-rows:repeat(3,100px);
+}
+
+.cell{
+    border:2px solid black;
+    font-size:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    background:white;
+}
+
+.cell:hover{
+    background:#e0e0e0;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    margin-top:10px;
+}
